@@ -12,26 +12,27 @@
 # Format of touch interaction data
 When a touch event happens on MultiTouchHandler, the data will be sent VXSlate via the server as JSON data with the following structure:\
 {<br/>
-   EventType: \<value\> (0: touch down, 1: touch move, 2: touch up/cancelled)\
-   PointerCount: \<value\> (number of fingers touching the screen)\
-   AvaiPointers: (followed by arrays of data of fingers on the screen)\
-   [<br/>
-      //data of finger 1\
-      {\
-         ID:\<value\> (ID of finger 1)\
-         RelX:\<value\> (X position of the finger, normalized to the mobile device's screen width)\
-         RelY:\<value\> (Y position of the finger, normalized to the mobile device's screen height)\
-         RelVelX:\<value\> (X velocity (per second) of the finger, normalized to the mobile device's screen width)\
-         RelVelY:\<value\> (Y velocity (per second) of the finger, normalized to the mobile device's screen height)\
-      }\
-      //data of finger 2\
-      {
-         ID:\<value\> (ID of finger 2)\
-         RelX:\<value\> (X position of the finger, normalized to the mobile device's screen width)\
-         RelY:\<value\> (Y position of the finger, normalized to the mobile device's screen height)\
-         RelVelX:\<value\> (X velocity (per second) of the finger, normalized to the mobile device's screen width)\
-         RelVelY:\<value\> (Y velocity (per second) of the finger, normalized to the mobile device's screen height)\
-      }\
-      ......\
-   ]<br/>
+&nbsp;&nbsp;&nbsp;EventType: \<value\> (0: touch down, 1: touch move, 2: touch up/cancelled)\
+&nbsp;&nbsp;&nbsp;PointerCount: \<value\> (number of fingers touching the screen)\
+&nbsp;&nbsp;&nbsp;AvaiPointers: (followed by arrays of data of fingers on the screen)\
+&nbsp;&nbsp;&nbsp;[<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;//data of finger 1\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ID:\<value\> (ID of finger 1)\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;RelX:\<value\> (X position of the finger, normalized to the mobile device's screen width)\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;RelY:\<value\> (Y position of the finger, normalized to the mobile device's screen height)\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;RelVelX:\<value\> (X velocity (per second) of the finger, normalized to the mobile device's screen width)\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;RelVelY:\<value\> (Y velocity (per second) of the finger, normalized to the mobile device's screen height)\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;//data of finger 2\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ID:\<value\> (ID of finger 2)\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;RelX:\<value\> (X position of the finger, normalized to the mobile device's screen width)\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;RelY:\<value\> (Y position of the finger, normalized to the mobile device's screen height)\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;RelVelX:\<value\> (X velocity (per second) of the finger, normalized to the mobile device's screen width)\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;RelVelY:\<value\> (Y velocity (per second) of the finger, normalized to the mobile device's screen height)\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;......\
+&nbsp;&nbsp;&nbsp;]<br/>
 }<br/>
