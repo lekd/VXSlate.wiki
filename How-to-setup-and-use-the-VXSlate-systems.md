@@ -11,27 +11,27 @@
 
 # Format of touch interaction data
 When a touch event happens on MultiTouchHandler, the data will be sent VXSlate via the server as JSON data with the following structure:\
-{\
-   EventType: <value> (0: touch down, 1: touch move, 2: touch up/cancelled)\
-   PointerCount: <value> (number of fingers touching the screen)\
+{<br/>
+   EventType: \<value\> (0: touch down, 1: touch move, 2: touch up/cancelled)\
+   PointerCount: \<value\> (number of fingers touching the screen)\
    AvaiPointers: (followed by arrays of data of fingers on the screen)\
-   [\\
+   [<br/>
       //data of finger 1\
       {\
          ID:\<value\> (ID of finger 1)\
-         RelX:<value> (X position of the finger, normalized to the mobile device's screen width)\
-         RelY:<value> (Y position of the finger, normalized to the mobile device's screen height)\
-         RelVelX:<value> (X velocity (per second) of the finger, normalized to the mobile device's screen width)\
-         RelVelY:<value> (Y velocity (per second) of the finger, normalized to the mobile device's screen height)\
+         RelX:\<value\> (X position of the finger, normalized to the mobile device's screen width)\
+         RelY:\<value\> (Y position of the finger, normalized to the mobile device's screen height)\
+         RelVelX:\<value\> (X velocity (per second) of the finger, normalized to the mobile device's screen width)\
+         RelVelY:\<value\> (Y velocity (per second) of the finger, normalized to the mobile device's screen height)\
       }\
       //data of finger 2\
       {
-         ID:<value> (ID of finger 2)\
-         RelX:<value> (X position of the finger, normalized to the mobile device's screen width)\
-         RelY:<value> (Y position of the finger, normalized to the mobile device's screen height)\
-         RelVelX:<value> (X velocity (per second) of the finger, normalized to the mobile device's screen width)\
-         RelVelY:<value> (Y velocity (per second) of the finger, normalized to the mobile device's screen height)\
+         ID:\<value\> (ID of finger 2)\
+         RelX:\<value\> (X position of the finger, normalized to the mobile device's screen width)\
+         RelY:\<value\> (Y position of the finger, normalized to the mobile device's screen height)\
+         RelVelX:\<value\> (X velocity (per second) of the finger, normalized to the mobile device's screen width)\
+         RelVelY:\<value\> (Y velocity (per second) of the finger, normalized to the mobile device's screen height)\
       }\
       ......\
-   ]\
-}\
+   ]<br/>
+}<br/>
