@@ -18,7 +18,7 @@ When a touch event happens on MultiTouchHandler, the data will be sent VXSlate v
    [\\
       //data of finger 1\
       {\
-         ID:<value> (ID of finger 1)\
+         ID:\<value\> (ID of finger 1)\
          RelX:<value> (X position of the finger, normalized to the mobile device's screen width)\
          RelY:<value> (Y position of the finger, normalized to the mobile device's screen height)\
          RelVelX:<value> (X velocity (per second) of the finger, normalized to the mobile device's screen width)\
