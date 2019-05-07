@@ -15,7 +15,7 @@ When a touch event happens on MultiTouchHandler, the data will be sent VXSlate v
    EventType: <value> (0: touch down, 1: touch move, 2: touch up/cancelled)\
    PointerCount: <value> (number of fingers touching the screen)\
    AvaiPointers: (followed by arrays of data of fingers on the screen)\
-   [\ 
+   [\\
       //data of finger 1\
       {\
          ID:<value> (ID of finger 1)\
